@@ -1,0 +1,13 @@
+{
+  "status": true,
+  "keys": [
+    {
+      "key": "ABC123",
+      "expired": "2026-01-30"
+    },
+    {
+      "key": "VIP-777",
+      "expired": "2026-02-15"
+    }
+  ]
+}
